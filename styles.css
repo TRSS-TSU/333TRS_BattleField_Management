@@ -1,0 +1,90 @@
+/* =============================================
+   334 TRS Battlefield Management — Image Review
+   ============================================= */
+
+/* Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Page */
+body {
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+  font-family: 'Courier New', Courier, monospace;
+  padding: 2rem 1rem;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  color: #00ff88;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+header p {
+  color: #666;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+}
+
+/* Image Sections */
+.img-section {
+  max-width: 860px;
+  margin: 0 auto 3rem auto;
+  padding: 1.5rem;
+  background: #0d0d1a;
+  border: 1px solid #2a2a4a;
+  border-radius: 4px;
+}
+
+.img-section h2 {
+  font-size: 1rem;
+  color: #00cc66;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #2a2a4a;
+}
+
+/* Standard images */
+.img-section > img {
+  display: block;
+  max-width: 800px;
+  width: 100%;
+  height: auto;
+}
+
+/* =============================================
+   3A Composite: topo background + MGRS grid
+   mix-blend-mode: multiply makes white pixels
+   in the foreground image transparent, allowing
+   the topographic contour map to show through.
+   ============================================= */
+
+.composite-wrap {
+  display: block;
+  max-width: 800px;
+  width: 100%;
+  background-image: url('images/3A/3A_bk_img.png');
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+}
+
+.composite-wrap img {
+  display: block;
+  width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;
+}
