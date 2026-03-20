@@ -3,7 +3,9 @@
    ============================================= */
 
 /* Reset */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -13,7 +15,7 @@
 body {
   background-color: #1a1a2e;
   color: #e0e0e0;
-  font-family: 'Courier New', Courier, monospace;
+  font-family: "Courier New", Courier, monospace;
   padding: 2rem 1rem;
 }
 
@@ -39,7 +41,7 @@ header p {
 
 /* Image Sections */
 .img-section {
-  max-width: 860px;
+  max-width: 900px;
   margin: 0 auto 3rem auto;
   padding: 1.5rem;
   background: #0d0d1a;
@@ -60,7 +62,7 @@ header p {
 /* Standard images */
 .img-section > img {
   display: block;
-  max-width: 800px;
+  max-width: 900px;
   width: 100%;
   height: auto;
 }
@@ -76,15 +78,26 @@ header p {
   display: block;
   max-width: 800px;
   width: 100%;
-  background-image: url('images/3A/3A_bk_img.png');
-  background-size: cover;
-  background-position: center top;
-  background-repeat: no-repeat;
 }
 
 .composite-wrap img {
+  position: relative;
   display: block;
   width: 100%;
   height: auto;
-  mix-blend-mode: multiply;
+  /* mix-blend-mode: ; */
+}
+
+.background-img {
+  position: relative;
+  top: 30px;
+  display: block;
+  width: 1170px;
+  height: 640px;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+    url("images/3A/3A_bk_img.jpg");
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
 }
